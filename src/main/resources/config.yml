@@ -1,5 +1,0 @@
-# 默认前缀（玩家无任何 LuckPerms 前缀时显示）
-default-prefix: "&7[玩家] "
-
-# 格式占位符: {prefix} 代表权限组前缀, {player} 代表玩家名
-tab-format: "{prefix}&f{player}"
